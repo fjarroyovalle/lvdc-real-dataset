@@ -1,42 +1,28 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="LVDC Conceptual Diagram" id="0">
-    <mxGraphModel dx="991" dy="501" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1120" math="0" shadow="0">
+  <diagram name="Figure 1 (Scientific Data, round 2)" id="fig1-scidata">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="338.46" pageHeight="135.50" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="ac" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=Liberation Sans;fontSize=15.34;" value="AC Grid" vertex="1">
-          <mxGeometry height="40" width="140" x="360" y="110" as="geometry" />
-        </mxCell>
-        <mxCell id="conv" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontFamily=Liberation Sans;fontSize=15.34;" value="AC/DC Converter" vertex="1">
-          <mxGeometry height="40" width="180" x="340" y="170" as="geometry" />
-        </mxCell>
-        <mxCell id="bus" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontFamily=Liberation Sans;fontSize=15.34;fontStyle=1;strokeWidth=3;" value="LVDC Bus (380 V)" vertex="1">
-          <mxGeometry height="60" width="240" x="310" y="230" as="geometry" />
-        </mxCell>
-        <mxCell id="loads" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=Liberation Sans;fontSize=15.34;" value="Loads" vertex="1">
-          <mxGeometry height="40" width="130" x="170" y="320" as="geometry" />
-        </mxCell>
-        <mxCell id="pv1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Liberation Sans;fontSize=15.34;" value="&lt;p class=&quot;p1&quot;&gt;Photovoltaic generation&lt;/p&gt;" vertex="1">
-          <mxGeometry height="40" width="200" x="330" y="320" as="geometry" />
-        </mxCell>
-        <mxCell id="bess" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=Liberation Sans;fontSize=15.34;" value="&lt;p class=&quot;p1&quot;&gt;Battery (Dataset B only)&lt;/p&gt;" vertex="1">
-          <mxGeometry height="40" width="180" x="560" y="320" as="geometry" />
-        </mxCell>
-        <mxCell id="e1" edge="1" parent="1" source="ac" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="conv" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e2" edge="1" parent="1" source="conv" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="bus" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e3" edge="1" parent="1" source="bus" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="loads" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e4" edge="1" parent="1" source="pv1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="bus" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e6" edge="1" parent="1" source="bus" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=block;startFill=1;endArrow=block;endFill=1;dashed=1;strokeWidth=2;" target="bess" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
+        <mxCell id="ac" value="AC grid" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Liberation Sans;fontSize=9;spacing=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=0.8;" vertex="1" parent="1"><mxGeometry x="56" y="6" width="60.00" height="18" as="geometry" /></mxCell>
+        <mxCell id="conv" value="AC/DC converter&lt;br&gt;&lt;font color=&quot;#b85450&quot;&gt;Nachladung P&lt;/font&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Liberation Sans;fontSize=9;spacing=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=0.8;" vertex="1" parent="1"><mxGeometry x="128" y="0" width="86.00" height="30" as="geometry" /></mxCell>
+        <mxCell id="bus" value="&lt;b&gt;LVDC bus (380 V)&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Liberation Sans;fontSize=9;spacing=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;align=left;spacingLeft=6;" vertex="1" parent="1"><mxGeometry x="0" y="42" width="336.96" height="20" as="geometry" /></mxCell>
+        <mxCell id="loads" value="Loads" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Liberation Sans;fontSize=9;spacing=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=0.8;" vertex="1" parent="1"><mxGeometry x="0" y="74" width="44.00" height="22" as="geometry" /></mxCell>
+        <mxCell id="k1" value="DC/DC K1&lt;br&gt;&lt;font color=&quot;#b85450&quot;&gt;NRE K1 P1&lt;/font&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Liberation Sans;fontSize=9;spacing=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=0.8;" vertex="1" parent="1"><mxGeometry x="56" y="74" width="58.00" height="30" as="geometry" /></mxCell>
+        <mxCell id="k4" value="DC/DC K4&lt;br&gt;&lt;font color=&quot;#b85450&quot;&gt;NRE K4 P1&lt;/font&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Liberation Sans;fontSize=9;spacing=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=0.8;" vertex="1" parent="1"><mxGeometry x="128" y="74" width="58.00" height="30" as="geometry" /></mxCell>
+        <mxCell id="k6" value="DC/DC K6&lt;br&gt;&lt;font color=&quot;#b85450&quot;&gt;NRE K6 P1&lt;/font&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Liberation Sans;fontSize=9;spacing=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=0.8;" vertex="1" parent="1"><mxGeometry x="196" y="74" width="58.00" height="30" as="geometry" /></mxCell>
+        <mxCell id="bat" value="Battery&lt;br&gt;inactive during A&lt;br&gt;active during B&lt;br&gt;&lt;font color=&quot;#b85450&quot;&gt;BAT I&lt;/font&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Liberation Sans;fontSize=9;spacing=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=0.8;" vertex="1" parent="1"><mxGeometry x="263" y="74" width="73.96" height="48" as="geometry" /></mxCell>
+        <mxCell id="pv" value="Vertical PV" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Liberation Sans;fontSize=9;spacing=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=0.8;" vertex="1" parent="1"><mxGeometry x="128" y="114" width="126.00" height="20" as="geometry" /></mxCell>
+        <mxCell id="vbus" value="NRE DCbus U" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Liberation Sans;fontSize=9;spacing=1;fillColor=#ffffff;strokeColor=#b85450;strokeWidth=0.8;fontColor=#b85450;" vertex="1" parent="1"><mxGeometry x="262" y="45" width="70" height="14" as="geometry" /></mxCell>
+        <mxCell id="e1" style="html=1;endArrow=none;strokeWidth=1;strokeColor=#000000;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="ac" target="conv"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="html=1;endArrow=none;strokeWidth=1;strokeColor=#000000;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5075;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="conv" target="bus"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="html=1;endArrow=none;strokeWidth=1;strokeColor=#000000;exitX=0.0653;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;dashed=1;dashPattern=3 2;" edge="1" parent="1" source="bus" target="loads"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" style="html=1;endArrow=none;strokeWidth=1;strokeColor=#000000;exitX=0.2523;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="bus" target="k1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" style="html=1;endArrow=none;strokeWidth=1;strokeColor=#000000;exitX=0.4659;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="bus" target="k4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" style="html=1;endArrow=none;strokeWidth=1;strokeColor=#000000;exitX=0.6677;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="bus" target="k6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" style="html=1;endArrow=none;strokeWidth=1;strokeColor=#000000;exitX=0.8903;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;dashed=1;dashPattern=3 2;" edge="1" parent="1" source="bus" target="bat"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" style="html=1;endArrow=none;strokeWidth=1;strokeColor=#000000;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.2302;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k4" target="pv"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" style="html=1;endArrow=none;strokeWidth=1;strokeColor=#000000;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.7698;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="k6" target="pv"><mxGeometry relative="1" as="geometry" /></mxCell>
       </root>
     </mxGraphModel>
   </diagram>

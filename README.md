@@ -118,7 +118,7 @@ The six figure files of the revised Data Descriptor are kept in `figures/`, with
 
 | Data Descriptor | File in `figures/` | Source |
 |-----------------|--------------------|--------|
-| Figure 1 | `LVDC_conceptual_diagram.pdf` | Schematic exported from `figures/LVDC_conceptual_diagram.drawio` |
+| Figure 1 | `LVDC_conceptual_diagram.pdf` | Validated schematic of the manuscript; editable design in `figures/LVDC_conceptual_diagram.drawio` |
 | Figure 2 | `variable_distribution_AB.pdf` | Reporting stage 04, Dataset A (Datasets A and B contain the same variables, so the chart is the same for both) |
 | Figure 3 | `raw_signals_AB.pdf` | Reporting stages 04 and 05, with a white background |
 | Figure 4 | `zenodo_record_structure.pdf` | Schematic of the structure of the Zenodo record, exported from `figures/zenodo_record_structure.drawio` |
@@ -146,7 +146,7 @@ The README of tag `zenodo-v4` describes the figures of the first version of the 
 
 Following the Figures section of the Scientific Data submission guidelines, all figures use the same typeface and text size: Liberation Sans (Debian/Ubuntu package `fonts-liberation`), with all text at 9 pt at the width at which each figure is placed in the manuscript. Figure 1 is placed at 0.75 of the text width and Figures 2 to 6 at the full text width (451.28 pt). Axis titles, panel titles, panel letters and the headers of the schematics are in bold. The exponents of the logarithmic axis of Figure 5 keep the usual Matplotlib superscript size.
 
-1. **Figures 1 and 4 (manual step).** The two `.drawio` files specify Liberation Sans, with font sizes set so that the exported text measures 9 pt at the placement width. Open `figures/LVDC_conceptual_diagram.drawio` and `figures/zenodo_record_structure.drawio` in draw.io and export each one as PDF (zoom 100%, border 0, crop to the diagram, white background) to `figures/LVDC_conceptual_diagram.pdf` and `figures/zenodo_record_structure.pdf`.
+1. **Figures 1 and 4 (schematics).** Figure 1 is the validated PDF `figures/LVDC_conceptual_diagram.pdf`, the file used in the manuscript. Its editable design is in `figures/LVDC_conceptual_diagram.drawio`, drawn in points at the placement width (338.46 pt) with Liberation Sans at 9 pt; `figures/LVDC_conceptual_diagram_light.svg` and `figures/LVDC_conceptual_diagram_dark.svg` show the same schematic at the top of this README. Figure 4 is a manual step: `figures/zenodo_record_structure.drawio` specifies Liberation Sans, with font sizes set so that the exported text measures 9 pt at the placement width. Open it in draw.io and export it as PDF (zoom 100%, border 0, crop to the diagram, white background) to `figures/zenodo_record_structure.pdf`.
 
 2. **Figures 2, 3, 5 and 6.** Run from the repository root:
 

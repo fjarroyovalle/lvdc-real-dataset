@@ -22,10 +22,11 @@ How it works:
      ticks are applied. The plotted data are compared with the reference run.
   4. Figure 3 is composed with 05_compose_dataset_overview_AB.py, its width is
      calibrated to 451.28 pt and a white vector background is added.
-  5. Figures 1 and 4 are schematics drawn in draw.io. Their PDF files are
-     exported by hand from figures/LVDC_conceptual_diagram.drawio and
-     figures/zenodo_record_structure.drawio (see the README) and are only
-     collected and checked here.
+  5. Figures 1 and 4 are schematics. Figure 1 is the validated PDF
+     figures/LVDC_conceptual_diagram.pdf (editable design in
+     figures/LVDC_conceptual_diagram.drawio); Figure 4 is exported by hand
+     from figures/zenodo_record_structure.drawio (see the README). Both PDF
+     files are only collected and checked here.
   6. The size of every text item is measured in the six PDF files at the width
      at which each figure is placed in the manuscript (Figure 1 at
      0.75\\linewidth, the others at \\linewidth).
@@ -99,7 +100,7 @@ FIGURES = {
 }
 # Text that must be in bold in each figure (axis titles, panel titles, letters, headers).
 BOLD_TEXT = {
-    1: ["LVDC Bus (380 V)"],
+    1: ["LVDC bus (380 V)"],
     2: ["Number of variables"],
     3: ["Vbus (V)", "Power (W)", "Relative time (min)", "a", "b"],
     4: ["Zenodo record (v4)", "Data files (CSV)", "Metadata files (Markdown)", "Documentation and example package"],
